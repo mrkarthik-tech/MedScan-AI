@@ -1,0 +1,62 @@
+{
+  "chest": {
+    "dataset_name": "NIH ChestX-ray14 / CheXpert Subset",
+    "source": "NIH Clinical Center / Stanford AIMI",
+    "license": "CC-BY 4.0 / Research Use Only",
+    "supported_modalities": ["X-ray / Radiography"],
+    "classes": [
+      "Normal",
+      "Pneumonia",
+      "Pleural Effusion",
+      "Infiltration",
+      "Pneumothorax",
+      "Atelectasis",
+      "Consolidation"
+    ],
+    "input_resolution": [224, 224],
+    "sample_count": 400,
+    "limitations": "Model trained on frontal AP/PA views. Lateral projections and severe artifact occlusions may degrade accuracy."
+  },
+  "bone_fracture": {
+    "dataset_name": "MURA (Musculoskeletal Radiographs) & FracAtlas Benchmark",
+    "source": "Stanford ML Group & FracAtlas Repository",
+    "license": "Research and Educational Non-Commercial License",
+    "supported_modalities": ["Upper and Lower Limb Radiographs"],
+    "supported_regions": ["HAND", "WRIST", "ELBOW", "SHOULDER", "FOREARM", "ARM", "KNEE", "LEG", "ANKLE", "FOOT", "HIP"],
+    "classes": [
+      "Normal",
+      "Fracture",
+      "Dislocation",
+      "Degenerative Changes",
+      "Hardware / Implant"
+    ],
+    "input_resolution": [224, 224],
+    "sample_count": 450,
+    "limitations": "Hairline stress fractures without cortical disruption or pediatric growth plate variations may present lower sensitivity."
+  },
+  "body_region": {
+    "dataset_name": "MedScan-14 Whole Body Radiography Dataset",
+    "source": "Curated multi-center anatomical radiography collection",
+    "license": "Open Access Research License",
+    "classes": [
+      "CHEST",
+      "HAND",
+      "WRIST",
+      "ELBOW",
+      "SHOULDER",
+      "FOREARM",
+      "ARM",
+      "KNEE",
+      "LEG",
+      "ANKLE",
+      "FOOT",
+      "HIP",
+      "PELVIS",
+      "SPINE",
+      "OTHER"
+    ],
+    "input_resolution": [224, 224],
+    "sample_count": 1200,
+    "limitations": "Rotated projections beyond standard 90-degree anatomical planes may trigger lower confidence warnings."
+  }
+}

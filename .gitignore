@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+npm-debug.log*
+
+# Local runtime data & generated synthetic datasets
+medscan.db
+*.db-journal
+*.db-wal
+storage/
+data/
+dataset/
+
+# Trained model weights (regenerate locally via `python -m backend.ml.training.train_all`)
+*.pt
+*.pth
+
+# Environment & secrets
+.env
+.env.*
+*.pem
+*.key
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

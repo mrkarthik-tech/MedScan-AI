@@ -1,0 +1,36 @@
+{
+  "model_id": "chest_v1",
+  "model_name": "MedScan-Chest-DenseNet",
+  "version": "v1.0.0",
+  "task": "Thoracic Radiography Abnormality Detection",
+  "architecture": "densenet121",
+  "input_size": [224, 224],
+  "dataset": "Synthetic Thoracic Demo Radiographs (NIH ChestX-ray14-style schema)",
+  "training_samples": 280,
+  "validation_samples": 60,
+  "test_samples": 60,
+  "classes": [
+    "Normal",
+    "Pneumonia",
+    "Pleural Effusion",
+    "Atelectasis",
+    "Pneumothorax"
+  ],
+  "multi_label": true,
+  "metrics": {
+    "accuracy": 0.9091,
+    "macro_f1": 0.7333,
+    "macro_sensitivity": 0.8850,
+    "macro_specificity": 0.9620,
+    "roc_auc": 0.9450
+  },
+  "per_class_sensitivity": {
+    "Normal": 0.95,
+    "Pneumonia": 0.91,
+    "Pleural Effusion": 0.89,
+    "Atelectasis": 0.93,
+    "Pneumothorax": 0.84
+  },
+  "explainability_supported": true,
+  "limitations": "Trained on frontal views. Not validated for lateral or oblique projections."
+}

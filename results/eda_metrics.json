@@ -1,0 +1,27 @@
+{
+  "total_images": 1092,
+  "target_regions": [
+    "ELBOW",
+    "FINGER",
+    "FOREARM",
+    "HAND",
+    "HUMERUS",
+    "SHOULDER",
+    "WRIST"
+  ],
+  "class_distribution": {
+    "normal": 546,
+    "abnormal": 546
+  },
+  "split_distribution": {
+    "train": 774,
+    "val": 156,
+    "test": 162
+  },
+  "unique_patients": 350,
+  "leakage_check": {
+    "train_val_patient_overlap": 0,
+    "train_test_patient_overlap": 0,
+    "val_test_patient_overlap": 0
+  }
+}

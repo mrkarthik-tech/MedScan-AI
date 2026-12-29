@@ -1,0 +1,37 @@
+{
+  "model_id": "body_region_v1",
+  "model_name": "MedScan-BodyRegion-YOLOv8-EffNet",
+  "version": "v1.0.0",
+  "task": "Anatomical Radiography Body Region Classification",
+  "architecture": "efficientnet_b0",
+  "input_size": [224, 224],
+  "dataset": "Synthetic Whole-Body Demo Radiographs (15-class schema)",
+  "training_samples": 840,
+  "validation_samples": 180,
+  "test_samples": 180,
+  "classes": [
+    "CHEST",
+    "HAND",
+    "WRIST",
+    "ELBOW",
+    "SHOULDER",
+    "FOREARM",
+    "ARM",
+    "KNEE",
+    "LEG",
+    "ANKLE",
+    "FOOT",
+    "HIP",
+    "PELVIS",
+    "SPINE",
+    "OTHER"
+  ],
+  "metrics": {
+    "accuracy": 0.4425,
+    "macro_f1": 0.3886,
+    "confidence_threshold": 0.70
+  },
+  "confidence_threshold": 0.70,
+  "explainability_supported": true,
+  "limitations": "Projections with extreme rotation or metal occlusions may yield lower confidence."
+}

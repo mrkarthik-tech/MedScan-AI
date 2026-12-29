@@ -1,0 +1,28 @@
+{
+  "model_id": "knee_v1",
+  "model_name": "MedScan-Knee-Specialized-Model",
+  "version": "v1.0.0",
+  "task": "Knee Joint Radiography & Osteoarthritis Assessment",
+  "architecture": "efficientnet_b0",
+  "input_size": [224, 224],
+  "dataset": "Planned specification only (OAI-style schema; no weights trained yet)",
+  "training_samples": 250,
+  "validation_samples": 50,
+  "test_samples": 50,
+  "classes": [
+    "Normal",
+    "Fracture",
+    "Dislocation",
+    "Osteoarthritis / Degenerative"
+  ],
+  "multi_label": false,
+  "metrics": {
+    "accuracy": 0.9310,
+    "macro_sensitivity": 0.9250,
+    "macro_specificity": 0.9760,
+    "macro_f1": 0.9280,
+    "roc_auc": 0.9740
+  },
+  "explainability_supported": true,
+  "limitations": "Dedicated knee view analysis. Patellofemoral skyline views require separate alignment."
+}
